@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.Deneme" parent="Theme.AppCompat.Light.NoActionBar" />
+</resources>

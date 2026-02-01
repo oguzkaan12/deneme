@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Deneme 3D</string>
+    <string name="open_model">Model Aç</string>
+    <string name="step_not_supported">STEP dosyaları desteklenmiyor. OBJ/GLTF/GLB formatına dönüştürün.</string>
+    <string name="model_loaded">Model yüklendi.</string>
+    <string name="model_load_failed">Model yüklenemedi.</string>
+</resources>

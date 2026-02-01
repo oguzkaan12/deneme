@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mesh Viewer</string>
+    <string name="open_file">Open STL/OBJ</string>
+    <string name="unsupported_file">Unsupported file type.</string>
+    <string name="load_failed">Failed to load mesh.</string>
+</resources>
